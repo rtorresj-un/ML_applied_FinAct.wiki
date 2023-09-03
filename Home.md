@@ -2,4 +2,4 @@ In 2023 second semester, the course of Machine Learning applications for actuary
 
 Then, the projects are listed:
 
-# Project one: provisions forecasting model for insurance companies: will be a model developed to understand the movements of provisions and forecast the liabilities that the insurance companies need to take into account for bussiness sustainability. The provisions and reserves are known by actuaries for be the most important variable in insurance industry.
+- Project one: provisions forecasting model for insurance companies: will be a model developed to understand the movements of provisions and forecast the liabilities that the insurance companies need to take into account for bussiness sustainability. The provisions and reserves are known by actuaries for be the most important variable in insurance industry.
