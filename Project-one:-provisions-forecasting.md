@@ -1,4 +1,4 @@
-#1. Business understanding
+# Business understanding
 Statement of Business Objective:
 The main goal of the project is to create a forecasting model on provisions for insurance companies. First, let's see some concepts related:
 
