@@ -12,7 +12,7 @@ Statement of Data Mining Objective
 
 - The objective of data mining procedure is to establish a solid base from where the diagnosis, modeling techniques and conclusions could be accurately and useful for the business. Particularly, the building of provisions data base includes identificaiton of claims, reserves and costs associated to insurances issued from 1987 to 1997, which are covering 10 year span of development of benefits.
 
-- The data mining procedure will be used as source of information for the development of Machine Learning modelling techniques which are intended to improve an industry standard, most known as the *chain ladder method*.
+- The data mining procedure will be used as source of information for the development of Machine Learning forecasting techniques which are intended to improve an industry standard, most known as the *chain ladder method*.
 
 Statement of Success Criteria
 
