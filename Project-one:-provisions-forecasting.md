@@ -39,5 +39,9 @@ Lastly, is preferred to conduct initial data reporting.
 
 ``
 
+## Data preparation
+
+In order to correct the issues observed on data exploration we need to clean our loss database. 
+
 References: 
 - Meyers, G. (2015). Stochastic loss reserving using Bayesian MCMC models. Arlington: Casualty Actuarial Society. Retrieved from: https://www.casact.org/publications-research/research/research-resources/loss-reserving-data-pulled-naic-schedule-p
