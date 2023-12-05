@@ -18,11 +18,9 @@ Statement of Success Criteria
 
 As the business needs are related directly with the liabilities optimization, diminishing costs and making a more efficient use of capital resources, next are presented tow main indicators of the project's contributions: 
 
-- In line with the data mining objective, the success criteria must be determined by the improvement of backtesting metrics compared to the base model mentioned before. 
+- In line with the data mining objective, the success criteria must be determined by the improvement of backtesting metrics compared to the base model mentioned before, or proving that standard method is significantly better than any other. 
 
 - As well as the data analysis and business understanding is useful for modelling purposes, any relevant conclusion in this way must be included in results and could be a success measurement of the project.
-
-...
 
 Focuses on understanding the project objectives and requirements from a business perspective, then converting this knowledge into a data mining problem definition and a preliminary plan designed to achieve the objectives.
 
@@ -30,18 +28,29 @@ Focuses on understanding the project objectives and requirements from a business
 
 Initial Data Analysis (IDA)
 
-Aim of IDA: execute accurate analysis of available database.
+The main aim of IDA is to execute accurate analysis of available database. For accomplishing this, we must analyze some graphs and measures about market data displayed, statistical components and focus on some attributes of the sample that could impact the results of the study.
 
-Metadata setup: is the document that describes the inventory and structure of data, on most ocassions the variables are unstructured;
+Metadata setup: here are presented the data displayed in auto insurance archives:
+- GRCODE NAIC company code (including insurer groups and single insurers)
+- GRNAME NAIC company name (including insurer groups and single insurers)
+- AccidentYear Accident year(1988 to 1997)
+- DevelopmentYear Development year (1988 to 1997)
+- DevelopmentLag Development year (AY-1987 + DY-1987 - 1)
+- IncurLoss_ Incurred losses and allocated expenses reported at year end
+- CumPaidLoss_ Cumulative paid losses and allocated expenses at year end
+- BulkLoss_ Bulk and IBNR reserves on net losses and defense and cost containment expenses reported at year end
+- PostedReserve97_ Posted reserves in year 1997 taken from the Underwriting and Investment Exhibit – Part 2A, including net losses unpaid and unpaid loss adjustment expenses
+- EarnedPremDIR_ Premiums earned at incurral year - direct and assumed
+- EarnedPremCeded_ Premiums earned at incurral year - ceded
+- EarnedPremNet_ Premiums earned at incurral year - net
+
 Data cleaning: filtering errors and dealing with information quality issues;
 Data screening: reviewing step on data cleaning procedures that allows to detect and correct data quality issues;
 Lastly, is preferred to conduct initial data reporting.
 
-``
-
 ## Data preparation
 
-In order to correct the issues observed on data exploration we need to clean our loss database. 
+In order to correct the issues observed on data exploration we need to clean our loss database. This procedure is explained on deep at the IDA notebook.
 
 References: 
 - Meyers, G. (2015). Stochastic loss reserving using Bayesian MCMC models. Arlington: Casualty Actuarial Society. Retrieved from: https://www.casact.org/publications-research/research/research-resources/loss-reserving-data-pulled-naic-schedule-p
